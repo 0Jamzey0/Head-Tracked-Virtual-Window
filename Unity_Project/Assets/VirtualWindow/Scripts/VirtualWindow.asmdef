@@ -1,0 +1,5 @@
+{
+  "name": "VirtualWindow",
+  "references": ["Unity.InferenceEngine"],
+  "autoReferenced": true
+}

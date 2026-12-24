@@ -1,0 +1,2 @@
+mean_fps,tracking_mean_ms,tracking_p95_ms,latency_mean_ms,latency_p95_ms,camera
+58.3506,13.6315,26.9178,18.107,32.4648,USB2.0 VGA UVC WebCam

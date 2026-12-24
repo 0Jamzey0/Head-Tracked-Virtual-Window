@@ -1,0 +1,3 @@
+# Keep every file byte for byte as submitted
+* -text
+*.shader linguist-language=ShaderLab

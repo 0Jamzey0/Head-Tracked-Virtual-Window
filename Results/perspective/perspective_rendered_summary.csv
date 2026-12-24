@@ -1,0 +1,4 @@
+method,mean_px,rms_px,max_px,points
+OffAxis,0.2492,0.2723,0.5801,20
+FixedCamera,134.0077,189.0975,409.2384,20
+NaiveFollow,579.8406,687.1247,972.7166,17

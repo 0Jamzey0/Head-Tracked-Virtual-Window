@@ -1,0 +1,6 @@
+Unity 6000.0.31f1
+CPU: Intel(R) Core(TM) i3-10110U CPU @ 2.10GHz (4 threads)
+GPU: Intel(R) UHD Graphics
+RAM: 3933 MB
+OS: Windows 11  (10.0.22631) 64bit
+Resolution: 1366x768, vsync on

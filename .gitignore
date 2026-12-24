@@ -1,0 +1,12 @@
+# Folders that Unity creates again by itself
+/Unity_Project/[Ll]ibrary/
+/Unity_Project/[Tt]emp/
+/Unity_Project/[Oo]bj/
+/Unity_Project/[Ll]ogs/
+/Unity_Project/[Uu]ser[Ss]ettings/
+/Unity_Project/[Bb]uild/
+/Unity_Project/*.csproj
+/Unity_Project/*.sln
+
+# Webcam pictures that -live saves are personal data
+session/

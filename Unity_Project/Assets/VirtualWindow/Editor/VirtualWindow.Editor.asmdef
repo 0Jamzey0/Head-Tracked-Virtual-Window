@@ -1,0 +1,5 @@
+{
+  "name": "VirtualWindow.Editor",
+  "references": ["VirtualWindow", "Unity.InferenceEngine"],
+  "includePlatforms": ["Editor"]
+}

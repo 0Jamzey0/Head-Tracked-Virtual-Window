@@ -1,0 +1,16 @@
+{
+    "screenDiagonalInches": 15.600000381469727,
+    "cameraAboveScreen": 0.009999999776482582,
+    "viewerDistance": 0.5,
+    "eyeSeparation": 0.06300000101327896,
+    "focalPixels": 567.2968139648438,
+    "cameraRotation": {
+        "x": -0.13202863931655885,
+        "y": -0.014714401215314865,
+        "z": 0.0031516640447080137,
+        "w": 0.9911317229270935
+    },
+    "neutralNoseRatio": 0.03768470883369446,
+    "flipWebcam": false,
+    "calibrated": true
+}
