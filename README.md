@@ -13,6 +13,10 @@ behaves like a real window: move left and you see more of the right side, move c
 | Salah El Din Mostafa Ahmed | 221004454 | Module 4: 3D scenes, meshes, shaders, demo video |
 | Youssef Ahmed Ali | 221005328 | Module 5: application control, user interface, latency measurement, live test |
 
+**Demo video** (also in this package as `Demo.mp4`):
+
+https://github.com/user-attachments/assets/d4840bad-2664-45c2-9233-30aa51031552
+
 | In this package | Content |
 |---|---|
 | [`Paper.pdf`](Paper.pdf) | Report, 4 pages, IEEE format |
